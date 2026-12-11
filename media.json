@@ -23,5 +23,10 @@
     "type": "image",
     "src": "media/1796973190414.jpg",
     "title": "फोटो"
+  },
+  {
+    "type": "video",
+    "src": "media/1796973584862.mp4",
+    "title": "वीडियो"
   }
 ]
