@@ -18,5 +18,10 @@
     "type": "video",
     "src": "media/1796972864242.mp4",
     "title": "video"
+  },
+  {
+    "type": "image",
+    "src": "media/1796973012083.jpg",
+    "title": "photo"
   }
 ]
