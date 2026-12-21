@@ -48,5 +48,10 @@
     "type": "video",
     "src": "media/1797849646344.mp4",
     "title": "video"
+  },
+  {
+    "type": "video",
+    "src": "media/1797849795159.mp4",
+    "title": "video 2"
   }
 ]
