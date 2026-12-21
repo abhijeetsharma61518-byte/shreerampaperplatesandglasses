@@ -58,5 +58,10 @@
     "type": "video",
     "src": "media/1797850108266.mp4",
     "title": "video 3"
+  },
+  {
+    "type": "image",
+    "src": "media/1797851352447.jpg",
+    "title": "फोटो"
   }
 ]
